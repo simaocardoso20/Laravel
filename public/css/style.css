@@ -1,0 +1,134 @@
+body{
+    background-color: #000000;
+    padding-top: 70px; 
+
+
+h1, h2, h3, h4, h5, h6, p {
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    font-weight: bold;
+}
+
+.form-label {
+    color: white !important;
+}
+
+
+/* Botão Edit  */
+.btn-warning {
+    background-color: #000000 !important; 
+    color: #ffffff !important; 
+    border: 1px solid #000000 !important;
+}
+
+/* Botão View */
+.btn-info {
+    background-color: #4d704d !important; 
+    color: #ffffff !important; 
+    border: 1px solid #4d704d !important;
+}
+
+/* Botão Delete */
+.btn-danger {
+    background-color: #dc3545 !important;
+    color: #ffffff !important;
+    border: 1px solid #dc3545 !important;
+}
+
+/* Botão Adicionar */
+.btn-primary {
+    background-color: #ffffff !important; 
+    color: rgb(0, 0, 0) !important; 
+    border: 1px solid #ffffff !important;
+    font-weight: bold;
+}
+
+/* Hover do botão */
+.btn-primary:hover {
+    background-color: #3a563a !important; 
+    color: white !important; 
+    border-color: #3a563a !important;
+}
+
+.btn btn-secondary {
+    background-color: #6c757d !important; 
+    color: white !important; 
+    border: 1px solid #6c757d !important;
+}
+
+
+/* Cards de álbuns com fundo branco e texto preto */
+.card {
+    background-color: white !important;
+    color: black !important;
+}
+
+.card-title {
+    color: black !important;
+}
+
+.card-text,
+.card-body p,
+.card-body strong {
+    color: rgb(102, 102, 102) !important;
+}
+
+.card-footer {
+    background-color: #f8f9fa;
+    border-top: 1px solid #dee2e6;
+}
+
+.card-footer .text-black {
+    color: black !important;
+}
+
+/* Placeholder de imagem */
+.card-img-top.bg-light {
+    background-color: #f8f9fa !important;
+    color: #6c757d !important;
+}
+
+
+/* Card de registro */
+.register-card {
+    width: 100%;
+    max-width: 400px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Labels com cor preta */
+.register-card .form-label {
+    color: #000000 !important;
+    font-weight: 500;
+}
+
+/* Botão Register com preenchimento verde */
+.btn-register {
+    background-color: #4d704d;
+    border-color: #4d704d;
+    color: #ffffff;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-register:hover {
+    background-color: #3d5a3d;
+    border-color: #3d5a3d;
+    color: #ffffff;
+}
+
+/* Botão Back outline */
+.register-card .btn-outline-secondary {
+    color: #6c757d;
+    border-color: #6c757d;
+}
+
+.register-card .btn-outline-secondary:hover {
+    background-color: #6c757d;
+    color: #ffffff;
+}
+
+
+

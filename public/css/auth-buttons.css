@@ -1,0 +1,83 @@
+/* auth-buttons.css */
+
+/* Container do nav de login/register */
+nav.flex {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+    padding: 1rem;
+    background-color: #ffffff; 
+    border-radius: 5px;
+}
+
+/* Botão Login */
+nav.flex a[href$="login"] {
+    display: inline-block;
+    padding: 0.5rem 1.2rem;
+    background-color: #FFD700; 
+    color: #000000;
+    font-weight: bold;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+nav.flex a[href$="login"]:hover {
+    background-color: #e6c200;
+    color: #000;
+    transform: translateY(-2px);
+}
+
+/* Botão Register */
+nav.flex a[href$="register"] {
+    display: inline-block;
+    padding: 0.5rem 1.2rem;
+    background-color: #1b1b18; 
+    color: #ffffff;
+    font-weight: bold;
+    border-radius: 5px;
+    text-decoration: none;
+    border: 2px solid #FFD700;
+    transition: all 0.3s ease;
+}
+
+nav.flex a[href$="register"]:hover {
+    background-color: #333333;
+    border-color: #FFD700;
+    transform: translateY(-2px);
+}
+
+/* Logout button */
+nav.flex form button {
+    padding: 0.5rem 1.2rem;
+    background-color: #dc3545;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+nav.flex form button:hover {
+    background-color: #b02a37;
+    transform: translateY(-2px);
+}
+
+/* Botão Dashboard */
+nav.flex a[href$="dashboard"] {
+    display: inline-block;
+    padding: 0.5rem 1.2rem;
+    background-color: #FFD700; 
+    color: #000;
+    font-weight: bold;
+    border-radius: 5px;
+    text-decoration: none; 
+    transition: all 0.3s ease;
+}
+
+nav.flex a[href$="dashboard"]:hover {
+    background-color: #e6c200;
+    color: #000;
+    transform: translateY(-2px);
+}

@@ -1,0 +1,54 @@
+/* dashboard.css */
+
+/* Container principal */
+.dashboard-container {
+    margin-top: 5rem;
+    text-align: center;
+}
+
+/* Título */
+.dashboard-container h1 {
+    color: #4d704d;
+    font-weight: 700;
+    margin-bottom: 3rem;
+}
+
+/* Cards principais */
+.dashboard-card {
+    text-decoration: none;
+    color: white;
+    border-radius: 12px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    padding: 2rem;
+    background-color: #353535;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.dashboard-card:hover {
+    text-decoration: none;
+    color: white;
+    background-color: #3a563a;
+}
+
+/* Título dentro do card */
+.dashboard-card h3 {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+/* Descrição dentro do card */
+.dashboard-card p {
+    font-size: 0.9rem;
+    color: #f0f0f0;
+}
+
+/* Efeito hover */
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
